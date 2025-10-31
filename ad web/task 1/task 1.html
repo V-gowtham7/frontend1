@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Navigation Menu</title>
+  <link rel="stylesheet" href="task 1.css">
+</head>
+
+<body>
+
+  <style>
+    /* Base styles */
+    head {
+      height: 100vh;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      height: 100%;
+      width: 100%;
+
+    }
+
+    /* Navigation styles */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: transparent;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      transition: background-color 0.4s ease, box-shadow 0.4s ease;
+      z-index: 999;
+    }
+
+    nav.scrolled {
+      background-color: rgb(75, 73, 73);
+      box-shadow: 0 2px 8px gray;
+    }
+
+    nav a {
+      color: #080101;
+      text-decoration: none;
+      font-size: 1.1em;
+      padding: 10px 15px;
+      border-radius: 5px;
+      transition: background 0.2, color 0.1;
+      text-shadow: yellow 10px;
+    }
+
+    nav a:hover {
+      background-color: whitesmoke;
+      color: aqua;
+    }
+
+    /* Dummy content to enable scrolling */
+    .content {
+      margin-top: 100px;
+      padding: 20px;
+      height: 2000px;
+      background: linear-gradient(to bottom, #f5f5f5, #ddd);
+      text-align: center;
+    }
+
+    img {
+      margin-top: 40px;
+      height: 200px;
+      width: 200;
+    }
+
+    h3 {
+      margin-top: 100px;
+      position: fi
+    }
+
+    .address {
+      margin-top: 50px;
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: space-evenly;
+    }
+
+    h1 {
+      text-align: center;
+    }
+  </style>
+
+  <!-- Navigation Menu -->
+  <nav id="navbar">
+    <a href="#">Home</a>
+    <a href="about.html">About</a>
+    <a href="C:\Users\gowth\OneDrive\Desktop\ad web\task 1\admission.html">Admission</a>
+    <a href="file:///C:/Users/gowth/OneDrive/Desktop/ad%20web/task%201/contact.html">Contact</a>
+  </nav>
+
+  <!-- Dummy content to scroll -->
+  <div class="content">
+    <h1>SNS INSTUTIONS</h1>
+    <p>This is dummy content to demonstrate the interactive behavior of the navigation bar.</p>
+    <!-- <img src="sns back.jpeg" alt="sns"> -->
+    <hr>
+    <h3> Our Location</h3>
+    <div class="address">
+      <address>536, Thudiyalur - Saravanampatti Rd, <br>Vellakinar, Coimbatore, Tamil Nadu 641029</address>
+      <address>WeWork Office, BLOCK-L, Embassy TechVillage,<br> Outer Ring Rd, Devarabisanahalli, Bellandur,
+        <br>Bengaluru,
+        Karnataka 560103.</address>
+    </div>
+  </div>
+
+
+  <!-- JavaScript to add scroll effect -->
+  <script>
+    const nav = document.getElementById('navbar');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        nav.classList.add('scrolled');
+      } else {
+        nav.classList.remove('scrolled');
+      }
+    });
+  </script>
+
+</body>
+
+</html>
